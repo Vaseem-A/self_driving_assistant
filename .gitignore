@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual environment
+.venv/
+
+# Data (if you don't want to upload raw videos)
+data/processed/
+# Keep raw videos small; or ignore if too big:
+# data/raw/
+
+# Outputs
+outputs/*.mp4
+
+# VS Code
+.vscode/
